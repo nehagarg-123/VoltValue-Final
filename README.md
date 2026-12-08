@@ -468,15 +468,15 @@ Save images in `docs/screenshots/` with these names and they will appear below.
 
 | Homepage | New appraisal / document upload |
 |---|---|
-| ![Homepage](docs/screenshots/homepage.png) | ![New appraisal](docs/screenshots/new-appraisal.png) |
+| ![Homepage](docs/screenshots/homepage.jpeg) | 
 
 | Battery health results | Trade-in valuation |
 |---|---|
-| ![Results dashboard](docs/screenshots/results-dashboard.png) | ![Trade-in valuation](docs/screenshots/trade-in-valuation.png) |
+| ![Results dashboard](docs/screenshots/results-dashboard.png) | 
 
 | Portfolio dashboard | Model & trust |
 |---|---|
-| ![Portfolio](docs/screenshots/portfolio.png) | ![Model and trust](docs/screenshots/model-trust.png) |
+| ![Portfolio](docs/screenshots/portfolio.jpeg) | ![Model and trust](docs/screenshots/model-trust.jpeg) |
 
 ---
 
