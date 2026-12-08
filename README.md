@@ -467,16 +467,16 @@ curl.exe -X POST http://localhost:8000/api/appraisals/quick -H "Content-Type: ap
 Save images in `docs/screenshots/` with these names and they will appear below.
 
 | Homepage | 
-|---|---|
 | ![Homepage](docs/screenshots/homepage.jpeg) | 
 
 | Battery health results |
-|---|---|
 | ![Results dashboard](docs/screenshots/result-dashboard.jpeg) | 
 
-| Portfolio dashboard | Model & trust |
-|---|---|
-| ![Portfolio](docs/screenshots/portfolio.jpeg) | ![Model and trust](docs/screenshots/model-trust.jpeg) |
+| Portfolio dashboard | 
+| ![Portfolio](docs/screenshots/portfolio.jpeg) |
+
+| Model & trust |
+| ![Model and trust](docs/screenshots/model-trust.jpeg) |
 
 ---
 
@@ -519,4 +519,4 @@ Rebuilding the synthetic data and test documents is described in `data/README.md
 
 ---
 
-Built by **Team Tektonic** for the Tekion TEK-QUBIT: Women of Impact 2026 hackathon.
+Built by **Team Tektonic:** for the Tekion TEK-QUBIT: Women of Impact 2026 hackathon.
