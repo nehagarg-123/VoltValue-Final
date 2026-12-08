@@ -472,7 +472,7 @@ Save images in `docs/screenshots/` with these names and they will appear below.
 
 | Battery health results |
 |---|---|
-| ![Results dashboard](docs/screenshots/results-dashboard.jpeg) | 
+| ![Results dashboard](docs/screenshots/result-dashboard.jpeg) | 
 
 | Portfolio dashboard | Model & trust |
 |---|---|
