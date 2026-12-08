@@ -1,0 +1,83 @@
+{
+  "case_id": "VV-002",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_fault"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": 1.81,
+    "blur_px": 1.0,
+    "noise_sigma": 20.2,
+    "min_shade": 0.71,
+    "jpeg_quality": 35
+  },
+  "printed_strings": [
+    "Tata Tiago Electric",
+    "43.5% OF SESSIONS",
+    "LiFePO4 (LFP)",
+    "HOT",
+    "24.0KWH",
+    "80.1% (BMS)",
+    "139,683 KM",
+    "JUN-2018",
+    "BMS_CELL_DELTA"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "model": "tiago",
+    "dc_fast_charge_pct": 43.5,
+    "battery_chemistry": "LFP",
+    "climate": "hot",
+    "battery_capacity_kwh": 24.0,
+    "measured_soh_pct": 80.1,
+    "odometer_km": 139683,
+    "registration_year": 2018,
+    "registration_month": 6
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 6,
+    "odometer_km": 139683,
+    "dc_fast_charge_pct": 43.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": 80.1,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": null,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 80.575,
+    "calendar_fade_pct": 4.947,
+    "cycle_fade_pct": 11.464,
+    "climate_fade_pct": 3.416,
+    "fault_fade_pct": 0.8,
+    "fade_multiplier": 0.9516,
+    "hidden_offset_pct": -0.244,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

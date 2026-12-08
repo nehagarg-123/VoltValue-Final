@@ -1,0 +1,414 @@
+{
+  "cases": 36,
+  "diagnostic_pdfs": 36,
+  "service_history_pdfs": 36,
+  "total_pdfs": 72,
+  "scanned_image_only_pdfs": 24,
+  "layouts": [
+    "layout_a_table",
+    "layout_b_narrative",
+    "layout_c_service_form"
+  ],
+  "dialects": [
+    "oem",
+    "abbrev",
+    "retention"
+  ],
+  "seed": 20261208,
+  "tag_counts": {
+    "dialect:abbrev": 12,
+    "dialect:oem": 12,
+    "dialect:retention": 12,
+    "fault": 6,
+    "layout:layout_a_table": 12,
+    "layout:layout_b_narrative": 12,
+    "layout:layout_c_service_form": 12,
+    "measured_clean": 6,
+    "measured_fault": 3,
+    "measured_missing": 3,
+    "missing_fields": 3,
+    "no_diagnostic": 4,
+    "odometer_conflict": 3,
+    "odometer_miles": 3,
+    "old": 3,
+    "plain": 9,
+    "scan:both": 6,
+    "scan:diag": 6,
+    "scan:none": 18,
+    "scan:service": 6,
+    "young": 3
+  },
+  "cases_manifest": [
+    {
+      "case_id": "VV-001",
+      "layout": "layout_a_table",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "measured_clean"
+      ],
+      "folder": "VV-001"
+    },
+    {
+      "case_id": "VV-002",
+      "layout": "layout_a_table",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_fault"
+      ],
+      "folder": "VV-002"
+    },
+    {
+      "case_id": "VV-003",
+      "layout": "layout_a_table",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-003"
+    },
+    {
+      "case_id": "VV-004",
+      "layout": "layout_a_table",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "fault"
+      ],
+      "folder": "VV-004"
+    },
+    {
+      "case_id": "VV-005",
+      "layout": "layout_a_table",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "missing_fields",
+        "no_diagnostic"
+      ],
+      "folder": "VV-005"
+    },
+    {
+      "case_id": "VV-006",
+      "layout": "layout_a_table",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "young"
+      ],
+      "folder": "VV-006"
+    },
+    {
+      "case_id": "VV-007",
+      "layout": "layout_a_table",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "old",
+        "odometer_conflict"
+      ],
+      "folder": "VV-007"
+    },
+    {
+      "case_id": "VV-008",
+      "layout": "layout_a_table",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_missing"
+      ],
+      "folder": "VV-008"
+    },
+    {
+      "case_id": "VV-009",
+      "layout": "layout_a_table",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-009"
+    },
+    {
+      "case_id": "VV-010",
+      "layout": "layout_a_table",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "measured_clean",
+        "odometer_miles"
+      ],
+      "folder": "VV-010"
+    },
+    {
+      "case_id": "VV-011",
+      "layout": "layout_a_table",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "fault"
+      ],
+      "folder": "VV-011"
+    },
+    {
+      "case_id": "VV-012",
+      "layout": "layout_a_table",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-012"
+    },
+    {
+      "case_id": "VV-013",
+      "layout": "layout_b_narrative",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "measured_clean"
+      ],
+      "folder": "VV-013"
+    },
+    {
+      "case_id": "VV-014",
+      "layout": "layout_b_narrative",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_fault",
+        "no_diagnostic"
+      ],
+      "folder": "VV-014"
+    },
+    {
+      "case_id": "VV-015",
+      "layout": "layout_b_narrative",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-015"
+    },
+    {
+      "case_id": "VV-016",
+      "layout": "layout_b_narrative",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "fault"
+      ],
+      "folder": "VV-016"
+    },
+    {
+      "case_id": "VV-017",
+      "layout": "layout_b_narrative",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "missing_fields"
+      ],
+      "folder": "VV-017"
+    },
+    {
+      "case_id": "VV-018",
+      "layout": "layout_b_narrative",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "young"
+      ],
+      "folder": "VV-018"
+    },
+    {
+      "case_id": "VV-019",
+      "layout": "layout_b_narrative",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "old",
+        "odometer_conflict"
+      ],
+      "folder": "VV-019"
+    },
+    {
+      "case_id": "VV-020",
+      "layout": "layout_b_narrative",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_missing"
+      ],
+      "folder": "VV-020"
+    },
+    {
+      "case_id": "VV-021",
+      "layout": "layout_b_narrative",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-021"
+    },
+    {
+      "case_id": "VV-022",
+      "layout": "layout_b_narrative",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "measured_clean",
+        "odometer_miles"
+      ],
+      "folder": "VV-022"
+    },
+    {
+      "case_id": "VV-023",
+      "layout": "layout_b_narrative",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "fault",
+        "no_diagnostic"
+      ],
+      "folder": "VV-023"
+    },
+    {
+      "case_id": "VV-024",
+      "layout": "layout_b_narrative",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-024"
+    },
+    {
+      "case_id": "VV-025",
+      "layout": "layout_c_service_form",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "measured_clean"
+      ],
+      "folder": "VV-025"
+    },
+    {
+      "case_id": "VV-026",
+      "layout": "layout_c_service_form",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_fault"
+      ],
+      "folder": "VV-026"
+    },
+    {
+      "case_id": "VV-027",
+      "layout": "layout_c_service_form",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-027"
+    },
+    {
+      "case_id": "VV-028",
+      "layout": "layout_c_service_form",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "fault"
+      ],
+      "folder": "VV-028"
+    },
+    {
+      "case_id": "VV-029",
+      "layout": "layout_c_service_form",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "missing_fields"
+      ],
+      "folder": "VV-029"
+    },
+    {
+      "case_id": "VV-030",
+      "layout": "layout_c_service_form",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "young"
+      ],
+      "folder": "VV-030"
+    },
+    {
+      "case_id": "VV-031",
+      "layout": "layout_c_service_form",
+      "dialect": "oem",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "old",
+        "odometer_conflict"
+      ],
+      "folder": "VV-031"
+    },
+    {
+      "case_id": "VV-032",
+      "layout": "layout_c_service_form",
+      "dialect": "abbrev",
+      "scan_mode": "diag",
+      "scenario_tags": [
+        "measured_missing",
+        "no_diagnostic"
+      ],
+      "folder": "VV-032"
+    },
+    {
+      "case_id": "VV-033",
+      "layout": "layout_c_service_form",
+      "dialect": "retention",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-033"
+    },
+    {
+      "case_id": "VV-034",
+      "layout": "layout_c_service_form",
+      "dialect": "oem",
+      "scan_mode": "service",
+      "scenario_tags": [
+        "measured_clean",
+        "odometer_miles"
+      ],
+      "folder": "VV-034"
+    },
+    {
+      "case_id": "VV-035",
+      "layout": "layout_c_service_form",
+      "dialect": "abbrev",
+      "scan_mode": "none",
+      "scenario_tags": [
+        "fault"
+      ],
+      "folder": "VV-035"
+    },
+    {
+      "case_id": "VV-036",
+      "layout": "layout_c_service_form",
+      "dialect": "retention",
+      "scan_mode": "both",
+      "scenario_tags": [
+        "plain"
+      ],
+      "folder": "VV-036"
+    }
+  ],
+  "notice": "All reports and labels are synthetic. Do not represent them as OEM reports or measured customer data."
+}

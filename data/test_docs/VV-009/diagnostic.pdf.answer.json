@@ -1,0 +1,61 @@
+{
+  "case_id": "VV-009",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "ATTO 3",
+    "42,332 kilometres",
+    "Cool / cold",
+    "Lithium iron phosphate (LFP)",
+    "December 2018",
+    "15.4 percent of charging sessions",
+    "60.5 kilowatt-hours",
+    "1079"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "atto3",
+    "odometer_km": 42332,
+    "climate": "cool",
+    "battery_chemistry": "LFP",
+    "registration_year": 2018,
+    "registration_month": 12,
+    "dc_fast_charge_pct": 15.4,
+    "battery_capacity_kwh": 60.5,
+    "charging_sessions_total": 1079
+  },
+  "combined_expected_battery_profile": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2018,
+    "registration_month": 12,
+    "odometer_km": 42332,
+    "dc_fast_charge_pct": 15.4,
+    "charging_sessions_total": 1079,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": null,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.048,
+    "calendar_fade_pct": 4.726,
+    "cycle_fade_pct": 2.069,
+    "climate_fade_pct": -0.799,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7651,
+    "hidden_offset_pct": 0.365,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

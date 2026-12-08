@@ -1,0 +1,63 @@
+{
+  "case_id": "VV-003",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Nexon EV",
+    "22.9 percent of charging sessions",
+    "Temperate",
+    "40.5 kilowatt-hours",
+    "4028",
+    "December 2019",
+    "Lithium iron phosphate (LFP)",
+    "128,666 kilometres"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "nexon",
+    "dc_fast_charge_pct": 22.9,
+    "climate": "moderate",
+    "battery_capacity_kwh": 40.5,
+    "charging_sessions_total": 4028,
+    "registration_year": 2019,
+    "registration_month": 12,
+    "battery_chemistry": "LFP",
+    "odometer_km": 128666
+  },
+  "combined_expected_battery_profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2019,
+    "registration_month": 12,
+    "odometer_km": 128666,
+    "dc_fast_charge_pct": 22.9,
+    "charging_sessions_total": 4028,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 271215,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 87.504,
+    "calendar_fade_pct": 4.331,
+    "cycle_fade_pct": 7.34,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.9911,
+    "hidden_offset_pct": 0.93,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

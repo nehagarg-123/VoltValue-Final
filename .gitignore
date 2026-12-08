@@ -1,0 +1,19 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+pgdata/
+*.egg-info/
+.DS_Store
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+data/generated/*
+!data/generated/.gitkeep
+# Phase 1 synthetic data is intentionally versioned as a reproducible benchmark.
+!data/generated/fleet_synthetic.csv
+!data/generated/fleet_synthetic.jsonl
+!data/generated/fleet_metadata.json
+frontend/tsconfig.tsbuildinfo

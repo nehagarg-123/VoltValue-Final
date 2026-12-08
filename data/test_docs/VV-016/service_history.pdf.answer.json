@@ -1,0 +1,68 @@
+{
+  "case_id": "VV-016",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "fault"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": 1.94,
+    "blur_px": 1.07,
+    "noise_sigma": 18.3,
+    "min_shade": 0.64,
+    "jpeg_quality": 36
+  },
+  "printed_strings": [
+    "ATTO 3",
+    "2019",
+    "194123 km",
+    "INR 354699"
+  ],
+  "expected_document_fields": {
+    "model": "atto3",
+    "registration_year": 2019,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ],
+    "base_value_inr": 354699
+  },
+  "combined_expected_battery_profile": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2019,
+    "registration_month": 4,
+    "odometer_km": 194123,
+    "dc_fast_charge_pct": 6.4,
+    "charging_sessions_total": 3520,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 354699,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 78.346,
+    "calendar_fade_pct": 4.591,
+    "cycle_fade_pct": 7.141,
+    "climate_fade_pct": 3.064,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 1.4136,
+    "hidden_offset_pct": -0.462,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

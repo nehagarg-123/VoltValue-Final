@@ -1,0 +1,52 @@
+{
+  "case_id": "VV-007",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_a_table",
+  "dialect": "oem",
+  "scenario_tags": [
+    "old",
+    "odometer_conflict"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Tiago EV",
+    "2019",
+    "145731 km",
+    "INR 150000"
+  ],
+  "expected_document_fields": {
+    "model": "tiago",
+    "registration_year": 2019,
+    "battery_events": [],
+    "base_value_inr": 150000
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2019,
+    "registration_month": 3,
+    "odometer_km": 145731,
+    "dc_fast_charge_pct": 0.0,
+    "charging_sessions_total": 3158,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 77.599,
+    "calendar_fade_pct": 4.616,
+    "cycle_fade_pct": 9.477,
+    "climate_fade_pct": 3.088,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.3651,
+    "hidden_offset_pct": -1.053,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

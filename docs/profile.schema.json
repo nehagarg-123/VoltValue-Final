@@ -1,0 +1,255 @@
+{
+  "$defs": {
+    "BatteryChemistry": {
+      "enum": [
+        "LFP",
+        "NMC",
+        "NCA",
+        "OTHER"
+      ],
+      "title": "BatteryChemistry",
+      "type": "string"
+    },
+    "Climate": {
+      "enum": [
+        "hot",
+        "moderate",
+        "cool"
+      ],
+      "title": "Climate",
+      "type": "string"
+    },
+    "Fault": {
+      "properties": {
+        "code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Fault code as printed, e.g. P1A7C",
+          "title": "Code"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Text next to the code",
+          "title": "Description"
+        },
+        "category": {
+          "$ref": "#/$defs/FaultCategory",
+          "default": "other",
+          "description": "thermal, imbalance, isolation or other"
+        }
+      },
+      "title": "Fault",
+      "type": "object"
+    },
+    "FaultCategory": {
+      "enum": [
+        "thermal",
+        "imbalance",
+        "isolation",
+        "other"
+      ],
+      "title": "FaultCategory",
+      "type": "string"
+    },
+    "VehicleModel": {
+      "enum": [
+        "nexon",
+        "zs",
+        "kona",
+        "tiago",
+        "comet",
+        "atto3",
+        "other"
+      ],
+      "title": "VehicleModel",
+      "type": "string"
+    }
+  },
+  "description": "What we know about a trade-in's battery. None means 'not stated in the documents'.",
+  "properties": {
+    "model": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/VehicleModel"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Vehicle model; 'other' if not in the list"
+    },
+    "battery_chemistry": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/BatteryChemistry"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Battery cathode chemistry, only when stated in source records"
+    },
+    "battery_capacity_kwh": {
+      "anyOf": [
+        {
+          "exclusiveMinimum": 0,
+          "maximum": 250,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Original/nominal pack capacity in kWh, only when stated",
+      "title": "Battery Capacity Kwh"
+    },
+    "registration_year": {
+      "anyOf": [
+        {
+          "maximum": 2100,
+          "minimum": 2005,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Registration Year"
+    },
+    "registration_month": {
+      "anyOf": [
+        {
+          "maximum": 12,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Registration Month"
+    },
+    "odometer_km": {
+      "anyOf": [
+        {
+          "maximum": 1000000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Highest odometer reading found",
+      "title": "Odometer Km"
+    },
+    "dc_fast_charge_pct": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Share of charging sessions on DC fast chargers",
+      "title": "Dc Fast Charge Pct"
+    },
+    "charging_sessions_total": {
+      "anyOf": [
+        {
+          "maximum": 100000,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Total charging sessions, if reported",
+      "title": "Charging Sessions Total"
+    },
+    "climate": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Climate"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "measured_soh_pct": {
+      "anyOf": [
+        {
+          "maximum": 100,
+          "minimum": 30,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Measured battery state of health, only if a test result is stated",
+      "title": "Measured Soh Pct"
+    },
+    "faults": {
+      "items": {
+        "$ref": "#/$defs/Fault"
+      },
+      "title": "Faults",
+      "type": "array"
+    },
+    "base_value_inr": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Market value before battery adjustment",
+      "title": "Base Value Inr"
+    },
+    "battery_events": {
+      "description": "Service lines about the battery, BMS or coolant",
+      "items": {
+        "type": "string"
+      },
+      "title": "Battery Events",
+      "type": "array"
+    }
+  },
+  "title": "BatteryProfile",
+  "type": "object"
+}

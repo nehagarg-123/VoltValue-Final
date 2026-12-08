@@ -1,0 +1,47 @@
+{
+  "case_id": "VV-013",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2024,
+    "registration_month": 5,
+    "odometer_km": 15474,
+    "dc_fast_charge_pct": 17.8,
+    "charging_sessions_total": 384,
+    "climate": "moderate",
+    "measured_soh_pct": 96.1,
+    "faults": [],
+    "base_value_inr": 681777,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 97.183,
+    "calendar_fade_pct": 2.249,
+    "cycle_fade_pct": 1.324,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7391,
+    "hidden_offset_pct": 0.176,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

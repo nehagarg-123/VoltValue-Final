@@ -1,0 +1,59 @@
+{
+  "case_id": "VV-002",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_a_table",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_fault"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Tiago Electric",
+    "2018",
+    "139,683 KM"
+  ],
+  "expected_document_fields": {
+    "model": "tiago",
+    "registration_year": 2018,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 6,
+    "odometer_km": 139683,
+    "dc_fast_charge_pct": 43.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": 80.1,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": null,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 80.575,
+    "calendar_fade_pct": 4.947,
+    "cycle_fade_pct": 11.464,
+    "climate_fade_pct": 3.416,
+    "fault_fade_pct": 0.8,
+    "fade_multiplier": 0.9516,
+    "hidden_offset_pct": -0.244,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

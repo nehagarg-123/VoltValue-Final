@@ -1,0 +1,53 @@
+{
+  "case_id": "VV-020",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_b_narrative",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_missing"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Nexon.ev",
+    "2022",
+    "59,591 KM"
+  ],
+  "expected_document_fields": {
+    "model": "nexon",
+    "registration_year": 2022,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "combined_expected_battery_profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2022,
+    "registration_month": 10,
+    "odometer_km": 59591,
+    "dc_fast_charge_pct": 30.5,
+    "charging_sessions_total": 1840,
+    "climate": null,
+    "measured_soh_pct": 92.4,
+    "faults": [],
+    "base_value_inr": null,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.771,
+    "calendar_fade_pct": 3.071,
+    "cycle_fade_pct": 4.008,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.1637,
+    "hidden_offset_pct": -0.009,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

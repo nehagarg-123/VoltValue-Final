@@ -1,0 +1,65 @@
+{
+  "case_id": "VV-034",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean",
+    "odometer_miles"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": -1.05,
+    "blur_px": 0.51,
+    "noise_sigma": 6.5,
+    "min_shade": 0.86,
+    "jpeg_quality": 59
+  },
+  "printed_strings": [
+    "MG Comet EV",
+    "2023",
+    "48452 km",
+    "INR 326579"
+  ],
+  "expected_document_fields": {
+    "model": "comet",
+    "registration_year": 2023,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ],
+    "base_value_inr": 326579
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 48453,
+    "dc_fast_charge_pct": 33.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": 91.4,
+    "faults": [],
+    "base_value_inr": 326579,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.834,
+    "calendar_fade_pct": 2.759,
+    "cycle_fade_pct": 4.842,
+    "climate_fade_pct": 1.42,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.8579,
+    "hidden_offset_pct": 0.426,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

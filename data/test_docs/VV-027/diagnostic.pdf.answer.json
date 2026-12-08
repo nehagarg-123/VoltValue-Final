@@ -1,0 +1,57 @@
+{
+  "case_id": "VV-027",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "MG Comet",
+    "90,279 kilometres",
+    "15.8 percent of charging sessions",
+    "17.3 kilowatt-hours",
+    "Lithium iron phosphate (LFP)",
+    "February 2023"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "comet",
+    "odometer_km": 90279,
+    "dc_fast_charge_pct": 15.8,
+    "battery_capacity_kwh": 17.3,
+    "battery_chemistry": "LFP",
+    "registration_year": 2023,
+    "registration_month": 2
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2023,
+    "registration_month": 2,
+    "odometer_km": 90279,
+    "dc_fast_charge_pct": 15.8,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 294404,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 89.537,
+    "calendar_fade_pct": 2.897,
+    "cycle_fade_pct": 7.282,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.0421,
+    "hidden_offset_pct": -0.146,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

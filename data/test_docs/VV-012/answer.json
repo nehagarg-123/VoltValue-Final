@@ -1,0 +1,49 @@
+{
+  "case_id": "VV-012",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "scan_mode": "both",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "comet",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2020,
+    "registration_month": 10,
+    "odometer_km": 113809,
+    "dc_fast_charge_pct": 47.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 182776,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 85.306,
+    "calendar_fade_pct": 3.961,
+    "cycle_fade_pct": 10.621,
+    "climate_fade_pct": 2.464,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7917,
+    "hidden_offset_pct": 1.198,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

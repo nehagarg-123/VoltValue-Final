@@ -1,0 +1,83 @@
+{
+  "case_id": "VV-030",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "young"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": -0.75,
+    "blur_px": 0.78,
+    "noise_sigma": 10.4,
+    "min_shade": 0.88,
+    "jpeg_quality": 60
+  },
+  "printed_strings": [
+    "MG ZS EV",
+    "50.3 kilowatt-hours",
+    "24.6 percent of charging sessions",
+    "392",
+    "0.957",
+    "May 2025",
+    "20,299 kilometres",
+    "Cool / cold",
+    "BMS_T_TEMP_HIGH"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "model": "zs",
+    "battery_capacity_kwh": 50.3,
+    "dc_fast_charge_pct": 24.6,
+    "charging_sessions_total": 392,
+    "measured_soh_pct": 95.7,
+    "registration_year": 2025,
+    "registration_month": 5,
+    "odometer_km": 20299,
+    "climate": "cool"
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2025,
+    "registration_month": 5,
+    "odometer_km": 20299,
+    "dc_fast_charge_pct": 24.6,
+    "charging_sessions_total": 392,
+    "climate": "cool",
+    "measured_soh_pct": 95.7,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 1093706,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.404,
+    "calendar_fade_pct": 1.927,
+    "cycle_fade_pct": 1.624,
+    "climate_fade_pct": -0.16,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 0.9539,
+    "hidden_offset_pct": 0.161,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

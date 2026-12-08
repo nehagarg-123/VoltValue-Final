@@ -1,0 +1,68 @@
+{
+  "case_id": "VV-030",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "young"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": -0.95,
+    "blur_px": 1.46,
+    "noise_sigma": 15.0,
+    "min_shade": 0.81,
+    "jpeg_quality": 44
+  },
+  "printed_strings": [
+    "MG ZS EV",
+    "2025",
+    "20,299 kilometres",
+    "Rs. 10,93,706"
+  ],
+  "expected_document_fields": {
+    "model": "zs",
+    "registration_year": 2025,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ],
+    "base_value_inr": 1093706
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2025,
+    "registration_month": 5,
+    "odometer_km": 20299,
+    "dc_fast_charge_pct": 24.6,
+    "charging_sessions_total": 392,
+    "climate": "cool",
+    "measured_soh_pct": 95.7,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 1093706,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.404,
+    "calendar_fade_pct": 1.927,
+    "cycle_fade_pct": 1.624,
+    "climate_fade_pct": -0.16,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 0.9539,
+    "hidden_offset_pct": 0.161,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

@@ -1,0 +1,6 @@
+# Dependencies for Phase 1 synthetic data, PDF generation and validation
+numpy>=1.24
+reportlab>=4.2
+Pillow>=10.0
+matplotlib>=3.8
+PyMuPDF>=1.24

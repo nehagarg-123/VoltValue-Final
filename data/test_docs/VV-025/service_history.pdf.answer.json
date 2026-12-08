@@ -1,0 +1,51 @@
+{
+  "case_id": "VV-025",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "MG ZS EV",
+    "2022",
+    "77815 km",
+    "INR 733416"
+  ],
+  "expected_document_fields": {
+    "model": "zs",
+    "registration_year": 2022,
+    "battery_events": [],
+    "base_value_inr": 733416
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2022,
+    "registration_month": 10,
+    "odometer_km": 77815,
+    "dc_fast_charge_pct": 23.3,
+    "charging_sessions_total": 2468,
+    "climate": "hot",
+    "measured_soh_pct": 80.0,
+    "faults": [],
+    "base_value_inr": 733416,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 80.212,
+    "calendar_fade_pct": 3.497,
+    "cycle_fade_pct": 4.672,
+    "climate_fade_pct": 1.672,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 2.0083,
+    "hidden_offset_pct": 0.024,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

@@ -1,0 +1,55 @@
+{
+  "case_id": "VV-015",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_b_narrative",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "BYD Atto3 EV",
+    "2024",
+    "23,166 kilometres",
+    "Rs. 15,15,688"
+  ],
+  "expected_document_fields": {
+    "model": "atto3",
+    "registration_year": 2024,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ],
+    "base_value_inr": 1515688
+  },
+  "combined_expected_battery_profile": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2024,
+    "registration_month": 11,
+    "odometer_km": 23166,
+    "dc_fast_charge_pct": 26.3,
+    "charging_sessions_total": 459,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 1515688,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 98.167,
+    "calendar_fade_pct": 1.978,
+    "cycle_fade_pct": 1.405,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.8055,
+    "hidden_offset_pct": -0.892,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

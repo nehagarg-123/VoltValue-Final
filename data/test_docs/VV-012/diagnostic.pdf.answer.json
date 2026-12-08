@@ -1,0 +1,66 @@
+{
+  "case_id": "VV-012",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": 0.76,
+    "blur_px": 0.71,
+    "noise_sigma": 6.3,
+    "min_shade": 0.82,
+    "jpeg_quality": 61
+  },
+  "printed_strings": [
+    "MG Comet EV",
+    "113,809 kilometres",
+    "Hot and humid (tropical)",
+    "October 2020",
+    "17.3 kilowatt-hours",
+    "47.5 percent of charging sessions"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "comet",
+    "odometer_km": 113809,
+    "climate": "hot",
+    "registration_year": 2020,
+    "registration_month": 10,
+    "battery_capacity_kwh": 17.3,
+    "dc_fast_charge_pct": 47.5
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2020,
+    "registration_month": 10,
+    "odometer_km": 113809,
+    "dc_fast_charge_pct": 47.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 182776,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 85.306,
+    "calendar_fade_pct": 3.961,
+    "cycle_fade_pct": 10.621,
+    "climate_fade_pct": 2.464,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7917,
+    "hidden_offset_pct": 1.198,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

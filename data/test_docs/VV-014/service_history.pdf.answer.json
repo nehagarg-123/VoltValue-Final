@@ -1,0 +1,60 @@
+{
+  "case_id": "VV-014",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_b_narrative",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_fault",
+    "no_diagnostic"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "MG ZS EV",
+    "2019",
+    "88,627 KM",
+    "240,170 INR"
+  ],
+  "expected_document_fields": {
+    "model": "zs",
+    "registration_year": 2019,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded",
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ],
+    "base_value_inr": 240170
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2019,
+    "registration_month": null,
+    "odometer_km": 88627,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 240170,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded",
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 90.807,
+    "calendar_fade_pct": 5.325,
+    "cycle_fade_pct": 5.318,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0.8,
+    "fade_multiplier": 0.7457,
+    "hidden_offset_pct": 0.456,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

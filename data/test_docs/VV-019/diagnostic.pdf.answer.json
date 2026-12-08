@@ -1,0 +1,62 @@
+{
+  "case_id": "VV-019",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "old",
+    "odometer_conflict"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Tiago Electric",
+    "LFP",
+    "24.0 kWh",
+    "3/2018",
+    "122890 km",
+    "2458",
+    "hot",
+    "72.8 %"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 3,
+    "odometer_km": 122890,
+    "charging_sessions_total": 2458,
+    "climate": "hot",
+    "measured_soh_pct": 72.8
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 3,
+    "odometer_km": 123663,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2458,
+    "climate": "hot",
+    "measured_soh_pct": 72.8,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 73.563,
+    "calendar_fade_pct": 5.047,
+    "cycle_fade_pct": 9.222,
+    "climate_fade_pct": 3.516,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.4571,
+    "hidden_offset_pct": 0.522,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "VV-018",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_b_narrative",
+  "dialect": "retention",
+  "scenario_tags": [
+    "young"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": 1.1,
+    "blur_px": 0.79,
+    "noise_sigma": 9.5,
+    "min_shade": 0.84,
+    "jpeg_quality": 64
+  },
+  "printed_strings": [
+    "Hyundai Kona EV",
+    "Temperate",
+    "18,230 kilometres",
+    "39.2 kilowatt-hours",
+    "0.952",
+    "June 2025",
+    "Nickel manganese cobalt (NMC)",
+    "17.9 percent of charging sessions"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "kona",
+    "climate": "moderate",
+    "odometer_km": 18230,
+    "battery_capacity_kwh": 39.2,
+    "measured_soh_pct": 95.2,
+    "registration_year": 2025,
+    "registration_month": 6,
+    "battery_chemistry": "NMC",
+    "dc_fast_charge_pct": 17.9
+  },
+  "combined_expected_battery_profile": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2025,
+    "registration_month": 6,
+    "odometer_km": 18230,
+    "dc_fast_charge_pct": 17.9,
+    "charging_sessions_total": null,
+    "climate": "moderate",
+    "measured_soh_pct": 95.2,
+    "faults": [],
+    "base_value_inr": 942745,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.542,
+    "calendar_fade_pct": 1.825,
+    "cycle_fade_pct": 1.574,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.2737,
+    "hidden_offset_pct": 0.129,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

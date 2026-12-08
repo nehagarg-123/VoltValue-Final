@@ -1,0 +1,68 @@
+{
+  "case_id": "VV-024",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_b_narrative",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": -1.76,
+    "blur_px": 1.26,
+    "noise_sigma": 18.4,
+    "min_shade": 0.78,
+    "jpeg_quality": 33
+  },
+  "printed_strings": [
+    "MG ZS EV",
+    "50.3 kilowatt-hours",
+    "33.7 percent of charging sessions",
+    "2023",
+    "40,449 kilometres",
+    "Nickel manganese cobalt (NMC)",
+    "Cool / cold"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "zs",
+    "battery_capacity_kwh": 50.3,
+    "dc_fast_charge_pct": 33.7,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 40449,
+    "battery_chemistry": "NMC",
+    "climate": "cool"
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 40449,
+    "dc_fast_charge_pct": 33.7,
+    "charging_sessions_total": null,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 819966,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.469,
+    "calendar_fade_pct": 3.173,
+    "cycle_fade_pct": 2.941,
+    "climate_fade_pct": -0.359,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.4807,
+    "hidden_offset_pct": 0.009,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

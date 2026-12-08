@@ -1,0 +1,48 @@
+{
+  "case_id": "VV-031",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "old",
+    "odometer_conflict"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": null,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 109409,
+    "dc_fast_charge_pct": 13.2,
+    "charging_sessions_total": 2603,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 88.887,
+    "calendar_fade_pct": 4.669,
+    "cycle_fade_pct": 7.721,
+    "climate_fade_pct": 3.14,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.6554,
+    "hidden_offset_pct": 0.935,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

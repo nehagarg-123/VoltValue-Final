@@ -1,0 +1,55 @@
+{
+  "case_id": "VV-026",
+  "layout": "layout_c_service_form",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_fault"
+  ],
+  "scan_mode": "diag",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2019,
+    "registration_month": 8,
+    "odometer_km": 179457,
+    "dc_fast_charge_pct": 32.8,
+    "charging_sessions_total": 3622,
+    "climate": null,
+    "measured_soh_pct": 86.9,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": 224194,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 85.812,
+    "calendar_fade_pct": 4.468,
+    "cycle_fade_pct": 10.183,
+    "climate_fade_pct": 2.944,
+    "fault_fade_pct": 0.8,
+    "fade_multiplier": 0.7691,
+    "hidden_offset_pct": -0.144,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

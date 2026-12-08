@@ -1,0 +1,17 @@
+{
+  "model": "nexon",
+  "registration_year": 2021,
+  "registration_month": 3,
+  "odometer_km": 52310,
+  "dc_fast_charge_pct": 18,
+  "climate": "moderate",
+  "measured_soh_pct": 89,
+  "faults": [],
+  "base_value_inr": 525000,
+  "battery_events": [
+    "03/2026 Odometer 52,310 km - annual service; HV battery check OK"
+  ],
+  "battery_chemistry": "LFP",
+  "battery_capacity_kwh": 40.5,
+  "charging_sessions_total": 420
+}

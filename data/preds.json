@@ -1,0 +1,671 @@
+{
+  "VV-001": {
+    "model": "tiago",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 56300,
+    "dc_fast_charge_pct": 29.3,
+    "charging_sessions_total": 1268,
+    "climate": "cool",
+    "measured_soh_pct": 90.9,
+    "faults": [],
+    "base_value_inr": 415981,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-002": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 6,
+    "odometer_km": 139683,
+    "dc_fast_charge_pct": 43.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": 80.1,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "CELL VOLTAGE IMBALANCE WARNING RECORDED",
+        "category": "imbalance"
+      },
+      {
+        "code": null,
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": null,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "VV-003": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2019,
+    "registration_month": 12,
+    "odometer_km": 128666,
+    "dc_fast_charge_pct": 22.9,
+    "charging_sessions_total": 4028,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 271215,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-004": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2020,
+    "registration_month": 11,
+    "odometer_km": 92510,
+    "dc_fast_charge_pct": 36.8,
+    "charging_sessions_total": 2961,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 409604,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "VV-005": {
+    "model": "nexon",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2025,
+    "registration_month": null,
+    "odometer_km": 19421,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 860728,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-006": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2025,
+    "registration_month": 7,
+    "odometer_km": 14046,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 1135178,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-007": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2019,
+    "registration_month": 3,
+    "odometer_km": 145731,
+    "dc_fast_charge_pct": 0.0,
+    "charging_sessions_total": 3158,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "VV-008": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2021,
+    "registration_month": 11,
+    "odometer_km": 79441,
+    "dc_fast_charge_pct": 23.2,
+    "charging_sessions_total": 1487,
+    "climate": null,
+    "measured_soh_pct": 90.4,
+    "faults": [],
+    "base_value_inr": 438601,
+    "battery_events": []
+  },
+  "VV-009": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2018,
+    "registration_month": 12,
+    "odometer_km": 42332,
+    "dc_fast_charge_pct": 15.4,
+    "charging_sessions_total": 1079,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": null,
+    "battery_events": []
+  },
+  "VV-010": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2021,
+    "registration_month": 9,
+    "odometer_km": 107835,
+    "dc_fast_charge_pct": 18.8,
+    "charging_sessions_total": 2347,
+    "climate": "moderate",
+    "measured_soh_pct": 82.6,
+    "faults": [],
+    "base_value_inr": 703253,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-011": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 137649,
+    "dc_fast_charge_pct": 36.7,
+    "charging_sessions_total": 3748,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "HV_ISO_WARN",
+        "description": "HIGH-VOLTAGE ISOLATION WARNING RECORDED",
+        "category": "isolation"
+      },
+      {
+        "code": null,
+        "description": "High-voltage isolation warning recorded",
+        "category": "isolation"
+      }
+    ],
+    "base_value_inr": 259109,
+    "battery_events": [
+      "2024 battery diagnostic: High-voltage isolation warning recorded"
+    ]
+  },
+  "VV-012": {
+    "model": "comet",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2020,
+    "registration_month": 10,
+    "odometer_km": 113809,
+    "dc_fast_charge_pct": 47.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 182776,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-013": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2024,
+    "registration_month": 5,
+    "odometer_km": 15474,
+    "dc_fast_charge_pct": 17.8,
+    "charging_sessions_total": 384,
+    "climate": "moderate",
+    "measured_soh_pct": 96.1,
+    "faults": [],
+    "base_value_inr": 681777,
+    "battery_events": []
+  },
+  "VV-014": {
+    "model": "zs",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2019,
+    "registration_month": null,
+    "odometer_km": 88627,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": null,
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": 240170,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded",
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-015": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2024,
+    "registration_month": 11,
+    "odometer_km": 23166,
+    "dc_fast_charge_pct": 26.3,
+    "charging_sessions_total": 459,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 1515688,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-016": {
+    "model": "atto3",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 60.5,
+    "registration_year": 2019,
+    "registration_month": 4,
+    "odometer_km": 194123,
+    "dc_fast_charge_pct": 6.4,
+    "charging_sessions_total": 3520,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 354699,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "VV-017": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2019,
+    "registration_month": 6,
+    "odometer_km": 66746,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150931,
+    "battery_events": []
+  },
+  "VV-018": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2025,
+    "registration_month": 6,
+    "odometer_km": 18230,
+    "dc_fast_charge_pct": 17.9,
+    "charging_sessions_total": null,
+    "climate": "moderate",
+    "measured_soh_pct": 95.2,
+    "faults": [],
+    "base_value_inr": 942745,
+    "battery_events": []
+  },
+  "VV-019": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2018,
+    "registration_month": 3,
+    "odometer_km": 123663,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2458,
+    "climate": "hot",
+    "measured_soh_pct": 72.8,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "VV-020": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2022,
+    "registration_month": 10,
+    "odometer_km": 59591,
+    "dc_fast_charge_pct": 30.5,
+    "charging_sessions_total": 1840,
+    "climate": null,
+    "measured_soh_pct": 92.4,
+    "faults": [],
+    "base_value_inr": null,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-021": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2024,
+    "registration_month": 10,
+    "odometer_km": 56447,
+    "dc_fast_charge_pct": 13.3,
+    "charging_sessions_total": 1230,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 840209,
+    "battery_events": []
+  },
+  "VV-022": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 50327,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 1271,
+    "climate": null,
+    "measured_soh_pct": 90.1,
+    "faults": [],
+    "base_value_inr": 761614,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "VV-023": {
+    "model": "tiago",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 19582,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 364706,
+    "battery_events": [
+      "2024 battery diagnostic: Intermittent battery management communication"
+    ]
+  },
+  "VV-024": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 40449,
+    "dc_fast_charge_pct": 33.7,
+    "charging_sessions_total": null,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 819966,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-025": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2022,
+    "registration_month": 10,
+    "odometer_km": 77815,
+    "dc_fast_charge_pct": 23.3,
+    "charging_sessions_total": 2468,
+    "climate": "hot",
+    "measured_soh_pct": 80.0,
+    "faults": [],
+    "base_value_inr": 733416,
+    "battery_events": []
+  },
+  "VV-026": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2019,
+    "registration_month": 8,
+    "odometer_km": 179457,
+    "dc_fast_charge_pct": 32.8,
+    "charging_sessions_total": 3622,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "CELL VOLTAGE IMBALANCE WARNING RECORDED",
+        "category": "imbalance"
+      },
+      {
+        "code": null,
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": 224194,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "VV-027": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2023,
+    "registration_month": 2,
+    "odometer_km": 90279,
+    "dc_fast_charge_pct": 15.8,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 294404,
+    "battery_events": []
+  },
+  "VV-028": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 5,
+    "odometer_km": 116225,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2335,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      },
+      {
+        "code": null,
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 150000,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "VV-029": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2020,
+    "registration_month": 6,
+    "odometer_km": 155717,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 357611,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-030": {
+    "model": "zs",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2025,
+    "registration_month": 5,
+    "odometer_km": 20299,
+    "dc_fast_charge_pct": 24.6,
+    "charging_sessions_total": 392,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      },
+      {
+        "code": null,
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 1093706,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "VV-031": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": null,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 109409,
+    "dc_fast_charge_pct": 13.2,
+    "charging_sessions_total": 2603,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "VV-032": {
+    "model": "comet",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2025,
+    "registration_month": null,
+    "odometer_km": 55983,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 397872,
+    "battery_events": []
+  },
+  "VV-033": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2022,
+    "registration_month": 9,
+    "odometer_km": 37603,
+    "dc_fast_charge_pct": 32.5,
+    "charging_sessions_total": 728,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 549897,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-034": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 48453,
+    "dc_fast_charge_pct": 33.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": 91.4,
+    "faults": [],
+    "base_value_inr": 326579,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "VV-035": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2019,
+    "registration_month": null,
+    "odometer_km": 124076,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2698,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "BATTERY TEMPERATURE EVENT RECORDED",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 150542,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "VV-036": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 7,
+    "odometer_km": 103178,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 3133,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  }
+}

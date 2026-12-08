@@ -1,0 +1,49 @@
+{
+  "case_id": "VV-001",
+  "layout": "layout_a_table",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "tiago",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 24.0,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 56300,
+    "dc_fast_charge_pct": 29.3,
+    "charging_sessions_total": 1268,
+    "climate": "cool",
+    "measured_soh_pct": 90.9,
+    "faults": [],
+    "base_value_inr": 415981,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 90.88,
+    "calendar_fade_pct": 2.51,
+    "cycle_fade_pct": 4.863,
+    "climate_fade_pct": -0.306,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.3558,
+    "hidden_offset_pct": -0.462,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

@@ -1,0 +1,62 @@
+{
+  "case_id": "VV-012",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": 0.77,
+    "blur_px": 0.6,
+    "noise_sigma": 9.7,
+    "min_shade": 0.9,
+    "jpeg_quality": 66
+  },
+  "printed_strings": [
+    "MG Comet EV",
+    "2020",
+    "113,809 kilometres",
+    "Rs. 1,82,776"
+  ],
+  "expected_document_fields": {
+    "model": "comet",
+    "registration_year": 2020,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ],
+    "base_value_inr": 182776
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2020,
+    "registration_month": 10,
+    "odometer_km": 113809,
+    "dc_fast_charge_pct": 47.5,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 182776,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 85.306,
+    "calendar_fade_pct": 3.961,
+    "cycle_fade_pct": 10.621,
+    "climate_fade_pct": 2.464,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7917,
+    "hidden_offset_pct": 1.198,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

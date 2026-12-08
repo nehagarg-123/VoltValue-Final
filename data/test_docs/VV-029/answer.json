@@ -1,0 +1,50 @@
+{
+  "case_id": "VV-029",
+  "layout": "layout_c_service_form",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "missing_fields"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2020,
+    "registration_month": 6,
+    "odometer_km": 155717,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 357611,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded",
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 89.852,
+    "calendar_fade_pct": 4.098,
+    "cycle_fade_pct": 8.957,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7333,
+    "hidden_offset_pct": 0.575,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

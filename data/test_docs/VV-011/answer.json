@@ -1,0 +1,55 @@
+{
+  "case_id": "VV-011",
+  "layout": "layout_a_table",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "fault"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 137649,
+    "dc_fast_charge_pct": 36.7,
+    "charging_sessions_total": 3748,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "HV_ISO_WARN",
+        "description": "High-voltage isolation warning recorded",
+        "category": "isolation"
+      }
+    ],
+    "base_value_inr": 259109,
+    "battery_events": [
+      "2024 battery diagnostic: High-voltage isolation warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 87.435,
+    "calendar_fade_pct": 5.302,
+    "cycle_fade_pct": 8.331,
+    "climate_fade_pct": 3.14,
+    "fault_fade_pct": 0.5,
+    "fade_multiplier": 0.7655,
+    "hidden_offset_pct": -0.775,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

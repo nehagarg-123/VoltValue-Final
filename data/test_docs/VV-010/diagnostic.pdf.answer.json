@@ -1,0 +1,66 @@
+{
+  "case_id": "VV-010",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean",
+    "odometer_miles"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "MG ZS EV",
+    "NMC",
+    "50.3 kWh",
+    "9/2021",
+    "67006 mi",
+    "18.8 %",
+    "2347",
+    "moderate",
+    "82.6 %"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2021,
+    "registration_month": 9,
+    "odometer_km": 107836,
+    "dc_fast_charge_pct": 18.8,
+    "charging_sessions_total": 2347,
+    "climate": "moderate",
+    "measured_soh_pct": 82.6
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2021,
+    "registration_month": 9,
+    "odometer_km": 107836,
+    "dc_fast_charge_pct": 18.8,
+    "charging_sessions_total": 2347,
+    "climate": "moderate",
+    "measured_soh_pct": 82.6,
+    "faults": [],
+    "base_value_inr": 703253,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 81.694,
+    "calendar_fade_pct": 4.04,
+    "cycle_fade_pct": 6.121,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.743,
+    "hidden_offset_pct": 0.596,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

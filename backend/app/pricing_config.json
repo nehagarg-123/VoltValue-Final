@@ -1,0 +1,36 @@
+{
+  "version": "pricing-v2",
+  "currency": "INR",
+  "_note": "Prototype commercial assumptions. Every value here must be reviewed with valuation stakeholders and replaced with verified OEM / supplier data before real use.",
+  "default_pack_cost_per_kwh_inr": 18000,
+  "pack_cost_by_model_inr": {},
+  "pricing_basis": "peer_relative",
+  "_pricing_basis_note": "peer_relative: the base value is a used-car guide price that already reflects a typical battery for this age and mileage, so only the difference vs peers is priced. absolute: base value assumes a new-condition battery, so the full SoH gap is deducted.",
+  "degradation_discount_multiplier": 1.0,
+  "premium_share": 0.5,
+  "premium_cap_pct_of_base": 3.0,
+  "uncertainty_reserve_rate": 0.6,
+  "fault_reserve_inr": {
+    "thermal": 25000,
+    "isolation": 30000,
+    "imbalance": 15000,
+    "other": 5000
+  },
+  "warranty_default": {
+    "years": 8,
+    "km": 160000,
+    "min_soh_pct": 70
+  },
+  "_warranty_note": "Illustrative battery warranty terms. Verify the exact years / km / SoH threshold per OEM and model.",
+  "warranty_by_model": {},
+  "warranty_reserve_relief_max": 0.4,
+  "battery_test_cost_inr": 2500,
+  "grade_thresholds": {
+    "A": 90,
+    "B": 80,
+    "C": 70,
+    "D": 0
+  },
+  "wide_interval_threshold_pct_points": 10,
+  "high_annual_km": 40000
+}

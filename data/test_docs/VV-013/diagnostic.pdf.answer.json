@@ -1,0 +1,63 @@
+{
+  "case_id": "VV-013",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Nexon EV",
+    "LFP",
+    "40.5 kWh",
+    "5/2024",
+    "15474 km",
+    "17.8 %",
+    "384",
+    "moderate",
+    "96.1 %"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2024,
+    "registration_month": 5,
+    "odometer_km": 15474,
+    "dc_fast_charge_pct": 17.8,
+    "charging_sessions_total": 384,
+    "climate": "moderate",
+    "measured_soh_pct": 96.1
+  },
+  "combined_expected_battery_profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2024,
+    "registration_month": 5,
+    "odometer_km": 15474,
+    "dc_fast_charge_pct": 17.8,
+    "charging_sessions_total": 384,
+    "climate": "moderate",
+    "measured_soh_pct": 96.1,
+    "faults": [],
+    "base_value_inr": 681777,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 97.183,
+    "calendar_fade_pct": 2.249,
+    "cycle_fade_pct": 1.324,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7391,
+    "hidden_offset_pct": 0.176,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

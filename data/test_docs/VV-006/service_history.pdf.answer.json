@@ -1,0 +1,62 @@
+{
+  "case_id": "VV-006",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_a_table",
+  "dialect": "retention",
+  "scenario_tags": [
+    "young"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": 2.59,
+    "blur_px": 1.14,
+    "noise_sigma": 16.1,
+    "min_shade": 0.68,
+    "jpeg_quality": 41
+  },
+  "printed_strings": [
+    "Hyundai Kona Electric",
+    "2025",
+    "14,046 kilometres",
+    "Rs. 11,35,178"
+  ],
+  "expected_document_fields": {
+    "model": "kona",
+    "registration_year": 2025,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ],
+    "base_value_inr": 1135178
+  },
+  "combined_expected_battery_profile": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2025,
+    "registration_month": 7,
+    "odometer_km": 14046,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 1135178,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.156,
+    "calendar_fade_pct": 1.787,
+    "cycle_fade_pct": 1.432,
+    "climate_fade_pct": 0.564,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.2445,
+    "hidden_offset_pct": 0.136,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

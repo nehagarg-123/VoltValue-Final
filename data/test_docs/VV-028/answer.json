@@ -1,0 +1,55 @@
+{
+  "case_id": "VV-028",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "fault"
+  ],
+  "scan_mode": "service",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 5,
+    "odometer_km": 116225,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2335,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 150000,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 80.921,
+    "calendar_fade_pct": 4.967,
+    "cycle_fade_pct": 9.3,
+    "climate_fade_pct": 3.436,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 1.0004,
+    "hidden_offset_pct": 0.168,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

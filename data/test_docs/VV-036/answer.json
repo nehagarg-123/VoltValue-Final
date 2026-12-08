@@ -1,0 +1,47 @@
+{
+  "case_id": "VV-036",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "scan_mode": "both",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 7,
+    "odometer_km": 103178,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 3133,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 89.728,
+    "calendar_fade_pct": 4.899,
+    "cycle_fade_pct": 8.145,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7752,
+    "hidden_offset_pct": 0.16,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

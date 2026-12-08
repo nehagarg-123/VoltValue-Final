@@ -1,0 +1,74 @@
+{
+  "case_id": "VV-035",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "fault"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "COMET EV",
+    "MODERATE",
+    "2019",
+    "LiFePO4 (LFP)",
+    "17.3KWH",
+    "124,076 KM",
+    "2698",
+    "BMS_T_TEMP_HIGH"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "model": "comet",
+    "climate": "moderate",
+    "registration_year": 2019,
+    "registration_month": null,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "odometer_km": 124076,
+    "charging_sessions_total": 2698
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2019,
+    "registration_month": null,
+    "odometer_km": 124076,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 2698,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 150542,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 87.723,
+    "calendar_fade_pct": 4.372,
+    "cycle_fade_pct": 9.08,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 0.8679,
+    "hidden_offset_pct": -0.599,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

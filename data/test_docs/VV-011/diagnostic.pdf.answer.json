@@ -1,0 +1,76 @@
+{
+  "case_id": "VV-011",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "fault"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "MG ZS EV",
+    "FEB-2019",
+    "137,649 KM",
+    "50.3KWH",
+    "Li-ion NMC",
+    "3748",
+    "36.7% OF SESSIONS",
+    "HOT",
+    "HV_ISO_WARN"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "HV_ISO_WARN",
+        "description": "High-voltage isolation warning recorded",
+        "category": "isolation"
+      }
+    ],
+    "model": "zs",
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 137649,
+    "battery_capacity_kwh": 50.3,
+    "battery_chemistry": "NMC",
+    "charging_sessions_total": 3748,
+    "dc_fast_charge_pct": 36.7,
+    "climate": "hot"
+  },
+  "combined_expected_battery_profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 137649,
+    "dc_fast_charge_pct": 36.7,
+    "charging_sessions_total": 3748,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "HV_ISO_WARN",
+        "description": "High-voltage isolation warning recorded",
+        "category": "isolation"
+      }
+    ],
+    "base_value_inr": 259109,
+    "battery_events": [
+      "2024 battery diagnostic: High-voltage isolation warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 87.435,
+    "calendar_fade_pct": 5.302,
+    "cycle_fade_pct": 8.331,
+    "climate_fade_pct": 3.14,
+    "fault_fade_pct": 0.5,
+    "fade_multiplier": 0.7655,
+    "hidden_offset_pct": -0.775,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

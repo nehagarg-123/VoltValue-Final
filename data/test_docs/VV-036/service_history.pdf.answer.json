@@ -1,0 +1,58 @@
+{
+  "case_id": "VV-036",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "heavy",
+    "rotation_deg": -0.8,
+    "blur_px": 1.31,
+    "noise_sigma": 15.9,
+    "min_shade": 0.82,
+    "jpeg_quality": 36
+  },
+  "printed_strings": [
+    "MG Comet EV",
+    "2018",
+    "103,178 kilometres",
+    "Rs. 1,50,000"
+  ],
+  "expected_document_fields": {
+    "model": "comet",
+    "registration_year": 2018,
+    "battery_events": [],
+    "base_value_inr": 150000
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 7,
+    "odometer_km": 103178,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 3133,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 89.728,
+    "calendar_fade_pct": 4.899,
+    "cycle_fade_pct": 8.145,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7752,
+    "hidden_offset_pct": 0.16,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

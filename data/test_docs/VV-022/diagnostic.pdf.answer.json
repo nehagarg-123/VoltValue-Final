@@ -1,0 +1,62 @@
+{
+  "case_id": "VV-022",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean",
+    "odometer_miles"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Hyundai Kona EV",
+    "NMC",
+    "39.2 kWh",
+    "5/2023",
+    "31271 mi",
+    "1271",
+    "90.1 %"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 50326,
+    "charging_sessions_total": 1271,
+    "measured_soh_pct": 90.1
+  },
+  "combined_expected_battery_profile": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 50326,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 1271,
+    "climate": null,
+    "measured_soh_pct": 90.1,
+    "faults": [],
+    "base_value_inr": 761614,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.34,
+    "calendar_fade_pct": 3.168,
+    "cycle_fade_pct": 3.637,
+    "climate_fade_pct": 1.432,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.93,
+    "hidden_offset_pct": 1.001,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

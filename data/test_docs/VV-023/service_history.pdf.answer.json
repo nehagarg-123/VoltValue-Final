@@ -1,0 +1,56 @@
+{
+  "case_id": "VV-023",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_b_narrative",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "fault",
+    "no_diagnostic"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Tata Tiago Electric",
+    "2023",
+    "19,582 KM",
+    "364,706 INR"
+  ],
+  "expected_document_fields": {
+    "model": "tiago",
+    "registration_year": 2023,
+    "battery_events": [
+      "2024 battery diagnostic: Intermittent battery management communication"
+    ],
+    "base_value_inr": 364706
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 19582,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 364706,
+    "battery_events": [
+      "2024 battery diagnostic: Intermittent battery management communication"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 95.545,
+    "calendar_fade_pct": 2.902,
+    "cycle_fade_pct": 2.041,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0.25,
+    "fade_multiplier": 1.1087,
+    "hidden_offset_pct": -1.275,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

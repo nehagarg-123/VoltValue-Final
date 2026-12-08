@@ -1,0 +1,15 @@
+{
+  "dataset_name": "VoltValue Synthetic EV Fleet",
+  "rows": 5000,
+  "seed": 20261207,
+  "simulator_version": "synthetic-physics-v1.1",
+  "as_of_date": "2026-12-07",
+  "label": "true_soh_pct",
+  "label_definition": "Synthetic latent SoH computed from the documented calendar/cycle ageing equations; not a measured vehicle value.",
+  "missingness": "Selected BatteryProfile fields are randomly set to null to simulate incomplete documents. Measured SoH exists for ~42% of vehicles.",
+  "hidden_variation": "Total fade is multiplied by a log-normal factor (sigma=0.25) and a hidden offset (sd=0.6 pts) is added, so labels are not an exact function of the visible fields.",
+  "files": [
+    "fleet_synthetic.jsonl",
+    "fleet_synthetic.csv"
+  ]
+}

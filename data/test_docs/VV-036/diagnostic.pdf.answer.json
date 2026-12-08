@@ -1,0 +1,66 @@
+{
+  "case_id": "VV-036",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": 0.55,
+    "blur_px": 0.53,
+    "noise_sigma": 7.6,
+    "min_shade": 0.85,
+    "jpeg_quality": 68
+  },
+  "printed_strings": [
+    "MG Comet EV",
+    "July 2018",
+    "103,178 kilometres",
+    "Temperate",
+    "3133",
+    "Lithium iron phosphate (LFP)",
+    "17.3 kilowatt-hours"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "comet",
+    "registration_year": 2018,
+    "registration_month": 7,
+    "odometer_km": 103178,
+    "climate": "moderate",
+    "charging_sessions_total": 3133,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "combined_expected_battery_profile": {
+    "model": "comet",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3,
+    "registration_year": 2018,
+    "registration_month": 7,
+    "odometer_km": 103178,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 3133,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 89.728,
+    "calendar_fade_pct": 4.899,
+    "cycle_fade_pct": 8.145,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.7752,
+    "hidden_offset_pct": 0.16,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 17.3
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "VV-004",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_a_table",
+  "dialect": "oem",
+  "scenario_tags": [
+    "fault"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "Hyundai Kona EV",
+    "NMC",
+    "39.2 kWh",
+    "11/2020",
+    "92510 km",
+    "36.8 %",
+    "2961",
+    "moderate",
+    "BMS_T_TEMP_HIGH"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2020,
+    "registration_month": 11,
+    "odometer_km": 92510,
+    "dc_fast_charge_pct": 36.8,
+    "charging_sessions_total": 2961,
+    "climate": "moderate"
+  },
+  "combined_expected_battery_profile": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2020,
+    "registration_month": 11,
+    "odometer_km": 92510,
+    "dc_fast_charge_pct": 36.8,
+    "charging_sessions_total": 2961,
+    "climate": "moderate",
+    "measured_soh_pct": null,
+    "faults": [
+      {
+        "code": "BMS_T_TEMP_HIGH",
+        "description": "Battery temperature event recorded",
+        "category": "thermal"
+      }
+    ],
+    "base_value_inr": 409604,
+    "battery_events": [
+      "2025 battery diagnostic: Battery temperature event recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 84.164,
+    "calendar_fade_pct": 4.453,
+    "cycle_fade_pct": 6.603,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 1.2,
+    "fade_multiplier": 1.3172,
+    "hidden_offset_pct": 0.073,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

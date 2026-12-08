@@ -1,0 +1,47 @@
+{
+  "case_id": "VV-025",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean"
+  ],
+  "scan_mode": "none",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2022,
+    "registration_month": 10,
+    "odometer_km": 77815,
+    "dc_fast_charge_pct": 23.3,
+    "charging_sessions_total": 2468,
+    "climate": "hot",
+    "measured_soh_pct": 80.0,
+    "faults": [],
+    "base_value_inr": 733416,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 80.212,
+    "calendar_fade_pct": 3.497,
+    "cycle_fade_pct": 4.672,
+    "climate_fade_pct": 1.672,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 2.0083,
+    "hidden_offset_pct": 0.024,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

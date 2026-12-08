@@ -1,0 +1,56 @@
+{
+  "case_id": "VV-005",
+  "document_file": "service_history.pdf",
+  "document_kind": "service_history",
+  "layout": "layout_a_table",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "missing_fields",
+    "no_diagnostic"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "NEXON EV",
+    "2025",
+    "19,421 KM",
+    "860,728 INR"
+  ],
+  "expected_document_fields": {
+    "model": "nexon",
+    "registration_year": 2025,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ],
+    "base_value_inr": 860728
+  },
+  "combined_expected_battery_profile": {
+    "model": "nexon",
+    "battery_chemistry": null,
+    "battery_capacity_kwh": null,
+    "registration_year": 2025,
+    "registration_month": null,
+    "odometer_km": 19421,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": null,
+    "climate": null,
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 860728,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 96.529,
+    "calendar_fade_pct": 1.731,
+    "cycle_fade_pct": 1.557,
+    "climate_fade_pct": 0.0,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.8914,
+    "hidden_offset_pct": 0.541,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

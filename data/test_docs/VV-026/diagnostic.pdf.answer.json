@@ -1,0 +1,83 @@
+{
+  "case_id": "VV-026",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "abbrev",
+  "scenario_tags": [
+    "measured_fault"
+  ],
+  "is_scanned_image_only": true,
+  "scan_degradation": {
+    "severity": "light",
+    "rotation_deg": 0.6,
+    "blur_px": 0.68,
+    "noise_sigma": 11.3,
+    "min_shade": 0.94,
+    "jpeg_quality": 69
+  },
+  "printed_strings": [
+    "NEXON EV",
+    "32.8% OF SESSIONS",
+    "40.5KWH",
+    "86.9% (BMS)",
+    "3622",
+    "179,457 KM",
+    "LiFePO4 (LFP)",
+    "AUG-2019",
+    "BMS_CELL_DELTA"
+  ],
+  "expected_document_fields": {
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "model": "nexon",
+    "dc_fast_charge_pct": 32.8,
+    "battery_capacity_kwh": 40.5,
+    "measured_soh_pct": 86.9,
+    "charging_sessions_total": 3622,
+    "odometer_km": 179457,
+    "battery_chemistry": "LFP",
+    "registration_year": 2019,
+    "registration_month": 8
+  },
+  "combined_expected_battery_profile": {
+    "model": "nexon",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5,
+    "registration_year": 2019,
+    "registration_month": 8,
+    "odometer_km": 179457,
+    "dc_fast_charge_pct": 32.8,
+    "charging_sessions_total": 3622,
+    "climate": null,
+    "measured_soh_pct": 86.9,
+    "faults": [
+      {
+        "code": "BMS_CELL_DELTA",
+        "description": "Cell voltage imbalance warning recorded",
+        "category": "imbalance"
+      }
+    ],
+    "base_value_inr": 224194,
+    "battery_events": [
+      "2024 battery diagnostic: Cell voltage imbalance warning recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 85.812,
+    "calendar_fade_pct": 4.468,
+    "cycle_fade_pct": 10.183,
+    "climate_fade_pct": 2.944,
+    "fault_fade_pct": 0.8,
+    "fade_multiplier": 0.7691,
+    "hidden_offset_pct": -0.144,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 40.5
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "VV-031",
+  "document_file": "diagnostic.pdf",
+  "document_kind": "diagnostic",
+  "layout": "layout_c_service_form",
+  "dialect": "oem",
+  "scenario_tags": [
+    "old",
+    "odometer_conflict"
+  ],
+  "is_scanned_image_only": false,
+  "scan_degradation": null,
+  "printed_strings": [
+    "TIAGO.EV",
+    "LFP",
+    "2/2019",
+    "109409 km",
+    "13.2 %",
+    "2603",
+    "hot"
+  ],
+  "expected_document_fields": {
+    "faults": [],
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 109409,
+    "dc_fast_charge_pct": 13.2,
+    "charging_sessions_total": 2603,
+    "climate": "hot"
+  },
+  "combined_expected_battery_profile": {
+    "model": "tiago",
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": null,
+    "registration_year": 2019,
+    "registration_month": 2,
+    "odometer_km": 109409,
+    "dc_fast_charge_pct": 13.2,
+    "charging_sessions_total": 2603,
+    "climate": "hot",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 150000,
+    "battery_events": []
+  },
+  "ground_truth": {
+    "true_soh_pct": 88.887,
+    "calendar_fade_pct": 4.669,
+    "cycle_fade_pct": 7.721,
+    "climate_fade_pct": 3.14,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.6554,
+    "hidden_offset_pct": 0.935,
+    "battery_chemistry": "LFP",
+    "battery_capacity_kwh": 24.0
+  },
+  "notice": "Synthetic benchmark answer. Latent true SoH is simulator-generated, not a measured vehicle value."
+}

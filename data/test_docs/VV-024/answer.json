@@ -1,0 +1,49 @@
+{
+  "case_id": "VV-024",
+  "layout": "layout_b_narrative",
+  "dialect": "retention",
+  "scenario_tags": [
+    "plain"
+  ],
+  "scan_mode": "both",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "zs",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3,
+    "registration_year": 2023,
+    "registration_month": null,
+    "odometer_km": 40449,
+    "dc_fast_charge_pct": 33.7,
+    "charging_sessions_total": null,
+    "climate": "cool",
+    "measured_soh_pct": null,
+    "faults": [],
+    "base_value_inr": 819966,
+    "battery_events": [
+      "Battery coolant level and leak inspection completed"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.469,
+    "calendar_fade_pct": 3.173,
+    "cycle_fade_pct": 2.941,
+    "climate_fade_pct": -0.359,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 1.4807,
+    "hidden_offset_pct": 0.009,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 50.3
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}

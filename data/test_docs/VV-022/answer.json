@@ -1,0 +1,50 @@
+{
+  "case_id": "VV-022",
+  "layout": "layout_b_narrative",
+  "dialect": "oem",
+  "scenario_tags": [
+    "measured_clean",
+    "odometer_miles"
+  ],
+  "scan_mode": "service",
+  "documents": [
+    "diagnostic.pdf",
+    "service_history.pdf"
+  ],
+  "profile": {
+    "model": "kona",
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2,
+    "registration_year": 2023,
+    "registration_month": 5,
+    "odometer_km": 50326,
+    "dc_fast_charge_pct": null,
+    "charging_sessions_total": 1271,
+    "climate": null,
+    "measured_soh_pct": 90.1,
+    "faults": [],
+    "base_value_inr": 761614,
+    "battery_events": [
+      "BMS software inspection completed; no pack replacement recorded"
+    ]
+  },
+  "ground_truth": {
+    "true_soh_pct": 91.34,
+    "calendar_fade_pct": 3.168,
+    "cycle_fade_pct": 3.637,
+    "climate_fade_pct": 1.432,
+    "fault_fade_pct": 0,
+    "fade_multiplier": 0.93,
+    "hidden_offset_pct": 1.001,
+    "battery_chemistry": "NMC",
+    "battery_capacity_kwh": 39.2
+  },
+  "scoring_notes": [
+    "null / [] means not stated; predicting a value for a null field counts as a hallucination",
+    "faults are compared by (code, category); descriptions are free text",
+    "battery_events are not scored",
+    "odometer_km is the highest reading across both documents, converted from miles when printed in miles",
+    "climate synonyms: 'Hot and humid (tropical)'=hot, 'Temperate'=moderate, 'Cool / cold'=cool; 'Capacity retention 0.846' = 84.6 %"
+  ],
+  "notice": "Synthetic benchmark answer."
+}
