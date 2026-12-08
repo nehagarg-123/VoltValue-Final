@@ -466,13 +466,13 @@ curl.exe -X POST http://localhost:8000/api/appraisals/quick -H "Content-Type: ap
 
 Save images in `docs/screenshots/` with these names and they will appear below.
 
-| Homepage | New appraisal / document upload |
+| Homepage | 
 |---|---|
 | ![Homepage](docs/screenshots/homepage.jpeg) | 
 
-| Battery health results | Trade-in valuation |
+| Battery health results |
 |---|---|
-| ![Results dashboard](docs/screenshots/results-dashboard.png) | 
+| ![Results dashboard](docs/screenshots/results-dashboard.jpeg) | 
 
 | Portfolio dashboard | Model & trust |
 |---|---|
